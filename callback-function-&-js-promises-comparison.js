@@ -78,3 +78,38 @@ watchingGitRepoPromise().then((message) => {
 }).catch((error) => {
     console.log(error.name + ' ' + error.message);
 })
+// promises are used for fetching data from a server, reading files or performing using .then() method and .catch()
+
+// fetch method
+
+/*
+fetch('https://jsonplaceholder.typicode.com/posts')
+    .then(handleResponse)
+    .then(data => {
+        console.log(data);
+    })
+    .catch(error => {
+        console.error('Error:', error);
+    });
+
+// Post method is used to submit data to be processed to a specified resource
+const newPost = {
+    title: 'New Post',
+    body: 'This is the body of the new post.',
+    userId: 1
+},
+fetch('https://jsonplaceholder.typicode.com/posts', {
+    method: 'POST',
+    headers: {
+        'Content-Type': 'application/json'
+    },
+    body: JSON.stringify(newPost)
+})
+    .then(handleResponse)
+    .then(data => {
+        console.log('Post Request Result:', data);
+})
+    .catch(error => {
+        console.error('Error:', error);
+});
+*/
